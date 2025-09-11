@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "D:\\universidad\\semestreAD\\distribuidas\\Api\\ApiPedidos\\ApiPedidos.csproj": {}
+    "D:\\data\\Documents\\Sexto_UTA\\Distribuidas\\Api\\PedidosaAPI\\ApiPedidos.csproj": {}
   },
   "projects": {
-    "D:\\universidad\\semestreAD\\distribuidas\\Api\\ApiPedidos\\ApiPedidos.csproj": {
+    "D:\\data\\Documents\\Sexto_UTA\\Distribuidas\\Api\\PedidosaAPI\\ApiPedidos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\universidad\\semestreAD\\distribuidas\\Api\\ApiPedidos\\ApiPedidos.csproj",
+        "projectUniqueName": "D:\\data\\Documents\\Sexto_UTA\\Distribuidas\\Api\\PedidosaAPI\\ApiPedidos.csproj",
         "projectName": "ApiPedidos",
-        "projectPath": "D:\\universidad\\semestreAD\\distribuidas\\Api\\ApiPedidos\\ApiPedidos.csproj",
-        "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
-        "outputPath": "D:\\universidad\\semestreAD\\distribuidas\\Api\\ApiPedidos\\obj\\",
+        "projectPath": "D:\\data\\Documents\\Sexto_UTA\\Distribuidas\\Api\\PedidosaAPI\\ApiPedidos.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "D:\\data\\Documents\\Sexto_UTA\\Distribuidas\\Api\\PedidosaAPI\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -37,11 +43,18 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Yarp.ReverseProxy": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -61,7 +74,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.413/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
